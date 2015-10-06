@@ -15,7 +15,7 @@ Infinity cameras also need their own software, from here:
 http://www.lumenera.com/support/downloads/microscopy-downloads.php#a
 
 ##TraitsUI
-We now need to install it - from a command prompt, type "pip install traits traitsui"
+We now need to install it - from a command prompt, type "conda install chaco", which will install chaco (graphing library), traits and traitsui.
 You may need to install the visual C++ libraries here:
 http://www.microsoft.com/en-us/download/details.aspx?id=44266
 To enable nice GUIs, we need to use QT API version2:
