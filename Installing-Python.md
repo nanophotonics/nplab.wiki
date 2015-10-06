@@ -11,7 +11,8 @@ http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv
 This will download a .whl file.  To install it, open a command prompt, and type:
 Cd Downloads  (or wherever it's been saved to)
 Pip install <name>.whl
-
+Infinity cameras also need their own software, from here:
+http://www.lumenera.com/support/downloads/microscopy-downloads.php#a
 
 ##TraitsUI
 We now need to install it - from a command prompt, type "pip install traits traitsui"
