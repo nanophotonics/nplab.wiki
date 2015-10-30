@@ -1,9 +1,17 @@
-Recommendation: use "Anaconda" version 2 - download and install (it's quite a few Mb)
+Recommendation: use "Anaconda" with Python version 2.7 - download and install (it's quite a few Mb)
 https://store.continuum.io/cshop/anaconda/
 
+To install nplab, we recommend first installing Github for Windows http://windows.github.com/
+You can either make your own account (best for PCs you use primarily) or log in as np-hera with the Hera password (best for shared lab PCs).  Then clone the nplab repository.
+
+After cloning the repository, open a command prompt (windows+R then cmd) and change to the nplab directory (`cd Documents/Github/nplab`) then run `python setup.py develop`.  This will set the library up so that you can edit and update it through github.  You can also just download it as a zip file, extract and run `python setup.py install` to install it as a package - though it's updated frequently so I recommend the first method.
+
+We also have issues with Spyder - you need to open preferences, pick "Console" and then "External Modules" and tick "Ignore API Errors" to get around Qt Version issues.
+
 ##Ocean Optics Spectrometers
-For spectrometers we need the "seabreeze" library (more on that at OO Spectrometer Driver):
+For spectrometers we need the "seabreeze" library (more on that in the seabreeze.py file, in nplab/instrument/spectrometer):
 http://downloads.oceanoptics.com/OEM/
+The installer is no longer obvious at the above link - but it's on the server in R:/0-SHARED/Equipment/Spectrometer/
 
 ##Cameras
 For cameras and the like we need "opencv":
