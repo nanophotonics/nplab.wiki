@@ -9,9 +9,7 @@ After cloning the repository, open a command prompt (windows+R then cmd) and cha
 We also have issues with Spyder - you need to open preferences, pick "Console" and then "External Modules" and tick "Ignore API Errors" to get around Qt Version issues.
 
 ##Ocean Optics Spectrometers
-For spectrometers we need the "seabreeze" library (more on that in the seabreeze.py file, in nplab/instrument/spectrometer):
-http://downloads.oceanoptics.com/OEM/
-The installer is no longer obvious at the above link - but it's on the server in R:/0-SHARED/Equipment/Spectrometer/
+For spectrometers we need the "seabreeze" library (more on that in the seabreeze.py file, in nplab/instrument/spectrometer), which you need to install.  See the [Ocean Optics Spectrometers] page.  NB there are important considerations if you also need to use Igor with the spectrometer on the same PC.
 
 ##Cameras
 For cameras and the like we need "opencv":
