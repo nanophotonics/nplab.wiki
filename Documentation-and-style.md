@@ -1,3 +1,4 @@
+# Documenting your code
 Your code will quickly become useless to everyone else, and in time to you, if you don't document it.  For your code to be useful in the library, you need to do the following as an *absolute minimum*:
 * Use sensible, descriptive function and argument names.  Avoid unnecessary abbreviations and don't be afraid to make your code a little longer for the sake of readability.  For example:
   - plot_graph_with_reference_and_background(spectrum, wavelengths, reference, background) is good
@@ -18,3 +19,10 @@ To summarise the suggestions:
 * Import things at the top of the file unless there's a very good reason not to, and put one import per line.
 * Avoid pointless whitespace (e.g. between a function and its arguments or before a comma) but do use spaces to avoid your code being too dense (e.g. too much space: "foo ( x , y , z )", just right: "foo(x, y, z)", not enough: "foo(x,y,z)").
 
+# Building the documentation
+In order to view the documentation in nplab that's been written using the above conventions, you need to build the documentation.  We need the sphinx_rtd_theme package, so install this with pip:
+`pip install sphinx_rtd_theme`
+The batch file `make_docs.bat` should build the documentation.  This does two main things:
+* Auto-generate Markdown/Restructured Text documentation from the Python source code (`sphinx-apidoc -f -o ./docs ./nplab`)
+* Build this into HTML documentation (`docs\make html`) and PDF (`docs\make latexpdf`)
+The resulting documentation will then be in the folder `docs\_build\html` or `docs\_build\latex` depending on whether you want the HTML or Latex (->PDF) versions.
