@@ -12,6 +12,7 @@ A few conventions that will make life easier:
  - Description – allow the user to make a note of the reading’s significance
  - Settings – this takes so little space/effort, it’s worth being complete; save the exposure time, gain, white balance, TEC temperature, etc.
  - Instrument Details – related to settings, it’s good practise to save e.g. serial number of the instrument, so you have a record of what you have done.
+ - Software Version - it's good to know what version of the code you are using, in case an error is discovered later.  Saving your experiment script with the data is also recommended.  If you use the nplab datafile wrapper, it automatically saves version information for both nplab and all loaded modules, as well as information on the Python version and your operating system.
 * Save the raw data!  If data is easier to see in a processed form (e.g. spectra, which should be referenced, etc.) then save whatever extra information you need to perform the processing along with the data.  If you really must, you could also save the processed data – but the Renderer mechanism should mean that it’s easy to quickly visualise data without preprocessing it.  
 If you are taking data to a subsequent analysis step, processed data is fair enough!  But I’d strongly encourage you to save the original, raw data and not to get rid of it unless there’s a very compelling reason (like we’ve run out of hard disks) and the raw data is very definitely of no further use.
 
