@@ -5,3 +5,5 @@ Each instrument class should have a function that displays a graphical interface
 If you use traitsui and subclass Instrument, it will automatically generate `show_gui()` for you.  Similarly, if you use Qt, all you need to do is provide a method `get_qt_ui()` that returns a Qt widget, and Instrument will do the rest.  This also means that if you need to pop up multiple GUIs, you can simply call `nplab.show_guis([list, of, instruments])` and all the interfaces will appear.  The call will finish when all windows have been closed.
 
 There's a general intention that the "renderer" system (used by the data browser) could be used in place of the "data" view - this would mean we only had to define the control view.  However, that's not been done yet...
+
+If you need graphs in your interface, pyqtgraph is very fast and powerful - and can integrate nicely with Qt Designer: http://www.pyqtgraph.org/documentation/how_to_use.html#embedding-widgets-inside-pyqt-applications
