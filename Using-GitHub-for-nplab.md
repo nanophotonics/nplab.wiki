@@ -1,5 +1,7 @@
 # Using GitHub for `nplab`
 Typically, we use the version of nplab in the "master" branch as our current working version - this will be in use by a lot of people, so it's important that we don't break code in the master branch.  If all you are doing is using the library (and not contributing code) the simple recipe is:
+1. test
+
 1. Sign up for GitHub and get someone to add you to the nano photonics organisation
 2. Download [GitHub for Windows](http://windows.github.com/)
 3. Clone the nplab repository
