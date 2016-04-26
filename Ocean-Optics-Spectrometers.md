@@ -1,7 +1,9 @@
 Python can easily use the "SeaBreeze" driver to access OO spectrometers.  This is **not** the  same as the Java-based OmniDriver framework used by our Igor XOP.  
 
+## Installing SeaBreeze
 The SeaBreeze driver lives here: http://downloads.oceanoptics.com/OEM/ but the Windows installer packages are hard to find - so we also keep a copy on our server at `R:\0-SHARED\Equipment\Spectrometer\Ocean Optics`.  Take care to choose the correct version (32- or 64-bit) or it won't work for you - I suggest on  64 bit computers you use 64 bit python and 64 bit SeaBreeze, on 32-bit computers obviously  both should be 32 bit.  32-bit python on 64-bit Windows is possible but I'm not sure why you'd want to do it.  Perhaps you could add a note here if you set the spectrometers up on such a system.
 
+## The Driver Shuffle
 Once it's downloaded, you may need to reassociate the spectrometer with the SeaBreeze  drivers: open Device Manager (from Control Panel -> System -> left-hand link bar)
 Find the spectrometer (probably under "Other Devices" or "Ocean Optics Devices") right-click and choose "Update Driver Software...".
 
