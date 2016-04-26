@@ -1,8 +1,7 @@
-Recommendation: use "Anaconda" with Python version 2.7 - download and install (it's quite a few Mb)
-https://store.continuum.io/cshop/anaconda/
+I recommend you use "Anaconda" with Python version 2.7 - it's a couple of hundred Mb and can be downloaded from [Continuum Analytics](https://store.continuum.io/cshop/anaconda/).
 
-To install nplab, we recommend first installing Github for Windows http://windows.github.com/
-You can either make your own account (best for PCs you use primarily) or log in as np-hera with the Hera password (best for shared lab PCs).  Then clone the nplab repository.
+To install nplab, we recommend first installing [Github for Windows](http://windows.github.com/)
+You can either make your own account (best for PCs you use primarily) or log in as np-hera with the Hera password (best for lab PCs).  Then clone the `nplab` repository.
 
 After cloning the repository, open a command prompt (windows+R then cmd) and change to the nplab directory (`cd Documents/Github/nplab`) then run `python setup.py develop`.  This will set the library up so that you can edit and update it through github.  You can also just download it as a zip file, extract and run `python setup.py install` to install it as a package - though it's updated frequently so I recommend the first method.
 
