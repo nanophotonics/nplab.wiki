@@ -4,6 +4,8 @@ The documentation can be automatically compiled, and it's there that you should 
 
 If you're setting up a new computer, see [[Installing Python]].
 
+You should also check out [[Using GitHub for nplab]] for a very brief guide on how to use GitHub to manage the code.
+
 There will be a number of different modules needed, which fall into a few broad types:
 * [[Instrument classes]] are blocks of code  centring around a class that controls a piece of hardware.  For example, the Prior Stage, Infinity Camera, Ocean Optics Spectrometer would all be examples of this.
  - Some instrument modules might not be intended for direct use, but support lots of instruments with related functionality.  For example, the SerialInstrument class is designed to be subclassed, to save you from writing too much boilerplate code.
