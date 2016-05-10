@@ -2,9 +2,9 @@ The data browser is a powerful way to look at the contents of an HDF5 file, plot
 
 The easiest way to pop up the data browser is to call ``show_gui()`` on the current data file:
 
-        import nplab
-        df = nplab.current_datafile()
-        df.show_gui()
+    import nplab
+    df = nplab.current_datafile()
+    df.show_gui()
 
 It's worth knowing that you can do this on any datafile that's opened using our wrapper code (see `nplab.datafile.DataFile`), and that it's possible to plot data in variables as well, so long as they are in the right format - they need to look like HDF5 datasets or groups, so use an `ArrayWithAttrs` (`nplab.utils.array_with_attrs.ArrayWithAttrs`) to wrap an array such that it looks like a dataset.
 
