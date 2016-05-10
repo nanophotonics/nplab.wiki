@@ -1,1 +1,11 @@
-It’s very useful to see what you’re doing as you go along.  Rather than have lots of ad-hoc graphing code, it would be nice to have a plugin-based system that can render data on-the-fly, adapting to whatever data it finds.  Richard has started this in the HDF5 browser, but the mechanism can be used elsewhere: a “renderer” class takes some data (in the form of an HDF5 dataset or group) and renders a graph.  It’s possible to create temporary HDF5 groups to pass data around without saving it.
+The data browser is a powerful way to look at the contents of an HDF5 file, plotting different datasets in different ways.  It's based on a plugin system, where you can pick how you want the data rendered and the most suitable method is chosen automatically.
+
+The easiest way to pop up the data browser is to call ``show_gui()`` on the current data file:
+
+        import nplab
+        df = nplab.current_datafile()
+        df.show_gui()
+
+It's worth knowing that you can do this on any datafile that's opened using our wrapper code (see `nplab.datafile.DataFile`), and that it's possible to plot data in variables as well, so long as they are in the right format - they need to look like HDF5 datasets or groups, so use an `ArrayWithAttrs` (`nplab.utils.array_with_attrs.ArrayWithAttrs`) to wrap an array such that it looks like a dataset.
+
+If you're generating a new sort of data that isn't plotted nicely by the existing plugins, it's easy to write a new one - just have a look at the existing renderers and copy one that looks appropriate.
