@@ -5,23 +5,23 @@ Your code will quickly become useless to everyone else, and in time to you, if y
   - ``plt_rab(spec, wl, ref, bg)`` is much harder to read
 * Include a docstring as the first line of every function.  This is just a string constant (usually triple-quoted so you can use multiple lines).  The first line of the docstring should briefly describe the function.  If you need to explain further (and you usually will) leave a blank line and continue.  Describing arguments and return value is very helpful.  Example:
 
-    def plot_graph_with_reference_and_background(spectrum, wavelengths, reference, background):
-        """Plot a spectrum, applying a reference and background-subtraction.
+        def plot_graph_with_reference_and_background(spectrum, wavelengths, reference, background):
+            """Plot a spectrum, applying a reference and background-subtraction.
+            
+            Arguments:
+            spectrum: np.ndarray
+                An array representing the raw spectrum, as taken from the spectrometer.
+            wavelengths: np.ndarray
+                An array with the wavelength for each pixel in nm.
+            reference: np.ndarray
+                The spectrum taken as a "white" reference, usually from a diffuser.  Note that this
+                is assumed not to be background-subtracted.
+            background: np.ndarray
+                The values read by the spectrometer in darkness.
         
-        Arguments:
-        spectrum: np.ndarray
-            An array representing the raw spectrum, as taken from the spectrometer.
-        wavelengths: np.ndarray
-            An array with the wavelength for each pixel in nm.
-        reference: np.ndarray
-            The spectrum taken as a "white" reference, usually from a diffuser.  Note that this
-            is assumed not to be background-subtracted.
-        background: np.ndarray
-            The values read by the spectrometer in darkness.
-    
-        The values actually plotted will be (spectrum - background)/(reference - background)
-        """"
-        actual plotting code
+            The values actually plotted will be (spectrum - background)/(reference - background)
+            """"
+            actual plotting code
 
 Additionally, use descriptive variable names so it's easy to see what's what, and add comments in the code where they are needed to understand what's going on.  Comments every line are not needed, but if you do something complicated or non-obvious, it helps to mention why.
 
