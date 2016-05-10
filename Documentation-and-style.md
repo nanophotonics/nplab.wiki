@@ -4,7 +4,7 @@ Your code will quickly become useless to everyone else, and in time to you, if y
   - ``plot_graph_with_reference_and_background(spectrum, wavelengths, reference, background)`` is good
   - ``plt_rab(spec, wl, ref, bg)`` is much harder to read
 * Include a docstring as the first line of every function.  This is just a string constant (usually triple-quoted so you can use multiple lines).  The first line of the docstring should briefly describe the function.  If you need to explain further (and you usually will) leave a blank line and continue.  Describing arguments and return value is very helpful.  Example:
-
+    
     def plot_graph_with_reference_and_background(spectrum, wavelengths, reference, background):
         """Plot a spectrum, applying a reference and background-subtraction.
     
