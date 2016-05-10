@@ -16,7 +16,8 @@ If you can fix a bug in the code, or if there's a new feature you want to add, d
 1. Ideally, log it as an issue.
 2. Create a new branch (there's a button for this in the GitHub app, and don't worry - you can click it after you've made changes).
 3. Click "commit" to save your modified code to this new branch.  This won't affect anyone else.
-4. Create a pull request (can also be done from the GitHub app) to ask for your changes to be pulled into the main library.
+4. Click "sync" or "publish" to make your branch available to everyone.
+5. Create a pull request (can also be done from the GitHub app) to ask for your changes to be pulled into the main library.
 
 You should probably then speak to someone who's maintaining the library, who will merge the pull request.  It's best to do things this way unless the bug fix is really trivial - otherwise it's easy to break code by changing things without checking.
 
