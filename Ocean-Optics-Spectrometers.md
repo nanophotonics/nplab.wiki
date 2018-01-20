@@ -24,4 +24,4 @@ If this doesn't work you might need to manually force the right version - instea
 There is a version of this guide with screenshots in our
 [IT Notebook](onenote:///O:\0-Shared\IT%20Notebook\Python.one#OO%20Spectrometer%20Driver&section-id={66689375-2D6A-47F4-A128-B10FAB5EA14E}&page-id={3AE432A5-0F3F-43F5-9982-81EFB4A6AFD8}&end)
 
-See also [SeaBreeze API](https://oceanoptics.com/apiseabreeze)e/ Appendix B for a more technical explanation
+See also [SeaBreeze API](https://oceanoptics.com/apiseabreeze/) Appendix B for a more technical explanation
