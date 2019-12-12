@@ -7,10 +7,10 @@ After cloning the repository, open a command prompt (windows+R then cmd) and cha
 
 We also have issues with Spyder - you need to open preferences, pick "Console" and then "External Modules" and tick "Ignore API Errors" to get around Qt Version issues.
 
-##Ocean Optics Spectrometers
+## Ocean Optics Spectrometers
 For spectrometers we need the "seabreeze" library (more on that in the seabreeze.py file, in nplab/instrument/spectrometer), which you need to install.  See the [[Ocean Optics Spectrometers]] page.  NB there are important considerations if you also need to use Igor with the spectrometer on the same PC.
 
-##Cameras
+## Cameras
 For cameras and the like we need "opencv", which is most easily installed using [Christof Gohlke's excellent binary packages](http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv)
 This will download a "Wheel" file (.whl).  To install it, open a command prompt, and type:
 `cd Downloads`  (or wherever it's been saved to)
@@ -27,7 +27,7 @@ You may need to install the [visual C++ libraries](http://www.microsoft.com/en-u
 * It can also help to select the "Ignore API errors" option.
 
 
-##Serial
+## Serial
 You need pyserial to access serial ports.  Open a windows command prompt (you can do this from within Spyder in the box on the bottom right, or choose "anaconda command prompt" from the anaconda folder in the start menu) and type:
 `pip install pyserial`
 This will install the necessary drivers, I don't think you should need to be an administrator to do this although some folk have said it didn't work for them unless they used a command prompt as administrator.
