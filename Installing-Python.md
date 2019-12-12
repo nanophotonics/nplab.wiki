@@ -18,7 +18,7 @@ This will download a "Wheel" file (.whl).  To install it, open a command prompt,
 Infinity cameras also need drivers, etc. from Lumenera - best is to install the [Infinity Capture](http://www.lumenera.com/support/downloads/microscopy-downloads.php#a) program.
 You can install OpenCV on a mac easily using homebrew (tap homebrew/science), you can then link it to your anaconda installation by symlinking `cv2.so` into your site-packages directory (`<anaconda>/lib/python2.7/site-packages\`) 
 
-##Traits, TraitsUI, etc.
+## Traits, TraitsUI, etc.
 We now need to install it - from a command prompt, type `conda install chaco`, which will install chaco (a graphing library), traits and traitsui.
 You may need to install the [visual C++ libraries](http://www.microsoft.com/en-us/download/details.aspx?id=44266) first.  To enable nice GUIs, we need to use QT API version2:
 
