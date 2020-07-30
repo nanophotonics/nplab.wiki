@@ -5,7 +5,6 @@ Tools>Preferences
 ![](https://files.slack.com/files-pri/T9A8CRXHP-FTW8C6JH2/1.png)
 Then add %gui qt to the Run Run code lines in IPython console>Startup
 ![](https://files.slack.com/files-pri/T9A8CRXHP-FTHTYUT8A/2.png)
-You also need to change the IPython console's graphics backend to Automatic.
 Click apply, restart any consoles, and run!
 
 However the gui generator can't generate its own ipython console if it's run from one. To facilitate this, I've added a 'terminal' keyword argument to GuiGenerator with a default of False. If you want a new terminal and are running in a python console, set this to True. This will preserve dock layouts that include a terminal.
