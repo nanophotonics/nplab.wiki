@@ -7,7 +7,7 @@ Make sure to check the "add Anaconda3 to my path environment variable" as it nor
 Either using a command prompt or an Anaconda prompt, you'll now need to install a couple of packages. I recommend using conda for all package installation, however if you only use pip this will also work.  
 type `conda install spyder`.
 
-You'll want to add nplab as a local package. To do this, first clone the nplab respository by clicking this [link](https://github.com/nanophotonics/nplab.wiki.git) (You'll need github desktop - [link](https://desktop.github.com/)). Open Spyder by typing `spyder` in the command prompt. Go to tools>PYTHONPATH manager. Add the path to Documents/GitHub/nplab, and click synchronize. Check that this worked by restarting the open console and typing `import nplab`.
+You'll want to add nplab as a local package. To do this, first clone the nplab respository by clicking this [link](x-github-client://openRepo/https://github.com/nanophotonics/nplab) (You'll need github desktop - [link](https://desktop.github.com/)). Open Spyder by typing `spyder` in the command prompt. Go to tools>PYTHONPATH manager. Add the path to Documents/GitHub/nplab, and click synchronize. Check that this worked by restarting the open console and typing `import nplab`.
 
 # Using the data browser
 First, try opening a data browser through spyder. Install `pyqtgraph` via conda. 
