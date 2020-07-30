@@ -12,9 +12,10 @@ You'll want to add nplab as a local package. To do this, first clone the nplab r
 # Using the data browser
 First, try opening a data browser through spyder. Install `pyqtgraph` via conda. 
 In the spyder console type:
-    from nplab.datafile import current
-    current().show_gui()
-
+```python    
+from nplab.datafile import current
+current().show_gui()
+```
 If this works, then you can try right clicking a .H5 file (you just created one with the above) and choosing open with... and navigate to nplab/ui/open_browser_cmd.bat.  If this doesn't work, you'll need to edit the system path environment variable to have the anaconda paths first. This can be done by following the images [here](https://imgur.com/a/DyoxZQi). 
 
 # Other packages
