@@ -19,8 +19,9 @@ Next we want to clone this repository, to take advantage of all the super cool c
 5. Download github desktop https://desktop.github.com/ and install it.
 
 6. Open the nplab repository homepage and click 'open with github desktop'. 
-![image](https://user-images.githubusercontent.com/43847943/174098749-48ba34d3-bdb7-4a70-85fc-f97eaae5ce3e.png)
-follow the prompts, and clone it in the default path (Documents/Github/).
+![image](https://user-images.githubusercontent.com/43847943/174103104-4f2e8dc7-acfc-4d3f-ad30-5e080c9b2a27.png)
+
+Follow the prompts, and clone it in the default path (Documents/Github/).
 Now to install some essential modules for using the h5 data browser, and spyder. 
 
 7. Open a new command prompt (or type `exit() ` in the existing one), and type `pip install spyder h5py pyqtgraph numpy matplotlib scipy`. The last 3 aren't strictly necessary but you'll probably use them at some point. 
@@ -31,6 +32,7 @@ Now to install some essential modules for using the h5 data browser, and spyder.
 9. Navigate to a .h5 file of your choice, or use nplab/nplab/examples/example_h5.h5. Right click, select open with, scroll to the bottom of the options and choose 'look for another app on this pc'. Navigate to ...Documents\GitHub\nplab\nplab\ui\open_browser_cmd.bat and select it. 
 
 ![image](https://user-images.githubusercontent.com/43847943/174102666-93ab71a4-5e42-49d6-bd15-c78aac29af09.png)
+
 I think that's everthing...
 
 xoxo Eoin
