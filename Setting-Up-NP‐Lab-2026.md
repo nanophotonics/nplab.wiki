@@ -114,16 +114,17 @@ The first concept to understand is that of the "Workspace". This is similar in i
 
 VS Code offers two ways to define your workspace. The first is just by opening a single folder. VS Code then treats this folder as a workspace and will store various workspace-specific settings etc within a .vscode folder within this folder. To open a folder as a workspace, go to "File" > "Open Folder...". Doing so will make the contents of the folder appear in the explorer sidebar and switch you to whatever environment has been configured within that folder for VS Code to use.
 
-The more complex way is by creating a workspace file that defines the workspace. This allows one to have a workspace where multiple folders are open at once. For instance, you may want a folder open for your current project, but for your workspace to also include your local copy of NP-Lab in a separate folder. To save a workspace to file, go to "File" > "Save Workspace As..." and choose a file to save it to. To reopen a previously defined workspace, go to "File" > "Open Workspace from File...".
+The more complex way is by creating a workspace file that defines the workspace. This allows one to have a workspace where multiple folders are open at once. For instance, you may want a folder open for your current project, but for your workspace to also include your local copy of NP-Lab in a separate folder. To create a workspace file, go to "File" > "Save Workspace As..." and choose a file to save it to. To reopen a previously defined workspace, go to "File" > "Open Workspace from File...". Within a workspace, you can add extra folders by going to "File" > "Add Folder to Workspace...".
 
 ### The Quick-Access Bar
 
-Everything in VS Code can be accessed via the quick-access bar (the search-bar-like thing at the top of the window). You can activate it by clicking on it, or by pressing `ctrl`+`p`. By default, the search window that opens will search for files matching your search pattern. However, by instead pressing `ctrl`+`shift`+`p` it will open the bar with a `>` already in the search box (or you can open it normally and type the `>` in yourself). With this character at the start of the text, it will instead search for different actions/commands
+Everything in VS Code can be accessed via the quick-access bar (the search-bar-like thing at the top of the window). You can activate it by clicking on it, or by pressing `ctrl`+`p`. By default, the search window that opens will search for files matching your search pattern. However, by instead pressing `ctrl`+`shift`+`p` it will open the bar with a `>` already in the search box (or you can open it normally and type the `>` in yourself). With this character at the start of the text, it will instead operate in "command mode", allowing you to search and activate different commands/actions that VS Code can perform.
 
 <p align="center">
 <img width="623" alt="Screenshot_20260520_142623" src="https://github.com/user-attachments/assets/9f44774a-7c37-4f96-9858-2120173183e2" />
 </p>
 
+So, if you're ever at a loss as to how to get VS Code to do something, just try pressing `ctrl`+`shift`+`p` and searching for what you want it to do.
 
 ## Cloning NP-Lab from GitHub
 
