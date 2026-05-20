@@ -154,4 +154,36 @@ Once this has finished, VS code will offer to open it for you. Do so, and make s
 
 ## Creating a Python Virtual Environment
 
-The next step is to create a virtual environment for your code to work within. This is a means of making sure the python packages we install for np-lab don't interfere with other python projects and/or applications installed on your system that use python.
+The next step is to create a virtual environment for your code to work within. This is a means of making sure the python packages we install for NP-Lab don't interfere with other python projects and/or applications installed on your system that use python.
+
+Thankfully, VS Code makes this very simple. With the NP-Lab folder that we just cloned into open, open up a python file (any will do). For instance, you can just open the "setup.py" file in the root of the folder. Then, in the bottom-right of the window there should be a little widget that shows you which python environment is currently in use. It will most likely just say something like "Python 3.xx.x" currently.
+
+<p align="center">
+<img width="1275" alt="Screenshot_20260520_150211" src="https://github.com/user-attachments/assets/7712d18d-9ef1-4bee-8993-cd1858e28cdf" />
+</p>
+
+Clicking this will open a quick-access window/menu at the top that allows you to select a different environment. In this list, select "Create Virtual Environment..."
+
+<p align="center">
+<img width="636" height="178" alt="Screenshot_20260520_150539" src="https://github.com/user-attachments/assets/736c028c-846f-4894-afe1-49287829fc28" />
+</p>
+
+then "venv":
+
+<p align="center">
+<img width="636" height="109" alt="Screenshot_20260520_150629" src="https://github.com/user-attachments/assets/61f1b4b5-a8df-4ecd-beef-c70ebedb6788" />
+</p>
+
+then "Quick Create":
+
+<p align="center">
+<img width="636" height="153" alt="Screenshot_20260520_150656" src="https://github.com/user-attachments/assets/f55b13e6-dc35-4a9a-b7bf-703431ab6546" />
+</p>
+
+This will automatically create a new virtual environment for you, and should also automatically install all the python packages that NP-Lab requires. The following popups should appear at the bottom-right of the window:
+
+<p align="center">
+<img width="465" height="180" alt="Screenshot_20260520_141409" src="https://github.com/user-attachments/assets/7d795e78-5dc5-48b9-a87d-5ec9a66a7e19" />
+</p>
+
+This may take a while because VS Code needs to install quite a few python packages for NP-Lab to function properly.
