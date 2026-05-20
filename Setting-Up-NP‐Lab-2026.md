@@ -165,19 +165,19 @@ Thankfully, VS Code makes this very simple. With the NP-Lab folder that we just 
 Clicking this will open a quick-access window/menu at the top that allows you to select a different environment. In this list, select "Create Virtual Environment..."
 
 <p align="center">
-<img width="636" height="178" alt="Screenshot_20260520_150539" src="https://github.com/user-attachments/assets/736c028c-846f-4894-afe1-49287829fc28" />
+<img width="636" alt="Screenshot_20260520_150539" src="https://github.com/user-attachments/assets/736c028c-846f-4894-afe1-49287829fc28" />
 </p>
 
 then "venv":
 
 <p align="center">
-<img width="636" height="109" alt="Screenshot_20260520_150629" src="https://github.com/user-attachments/assets/61f1b4b5-a8df-4ecd-beef-c70ebedb6788" />
+<img width="636" alt="Screenshot_20260520_150629" src="https://github.com/user-attachments/assets/61f1b4b5-a8df-4ecd-beef-c70ebedb6788" />
 </p>
 
 then "Quick Create":
 
 <p align="center">
-<img width="636" height="153" alt="Screenshot_20260520_150656" src="https://github.com/user-attachments/assets/f55b13e6-dc35-4a9a-b7bf-703431ab6546" />
+<img width="636" alt="Screenshot_20260520_150656" src="https://github.com/user-attachments/assets/f55b13e6-dc35-4a9a-b7bf-703431ab6546" />
 </p>
 
 This will automatically create a new virtual environment for you, and should also automatically install all the python packages that NP-Lab requires. The following popups should appear at the bottom-right of the window:
@@ -189,7 +189,7 @@ This will automatically create a new virtual environment for you, and should als
 This may take a while because VS Code needs to install quite a few python packages for NP-Lab to function properly. The python widget at the bottom should now say ".venv" thus indicating that we have successfully created and switched to our new virtual environment. You should also be able to see the ".venv" folder that has been created where the virtual environment and all its packages are stored.
 
 <p align="center">
-<img width="1275" height="937" alt="Screenshot_20260520_151306-1" src="https://github.com/user-attachments/assets/0ca64a15-f385-4bed-8dfc-57a956a7fdab" />
+<img width="1275" alt="Screenshot_20260520_151306-1" src="https://github.com/user-attachments/assets/0ca64a15-f385-4bed-8dfc-57a956a7fdab" />
 </p>
 
 If your intention is to work directly on NP-Lab (i.e., bug fixing, creating new drivers etc), then this should be sufficient. Any time you wish to do so, just make sure you open the NP-Lab folder in VS Code ("File" > "Open Folder...") and the workspace should restore itself to this configuration.
@@ -217,7 +217,7 @@ PYTHONPATH=./:/home/username/Projects/nplab
 the difference being that a `:` is used as the separator on such systems rather than `;`.
 
 <p align="center">
-<img width="1275" height="937" alt="Screenshot_20260520_152440" src="https://github.com/user-attachments/assets/540e539f-20f9-41ab-9b78-6ac8ebce4e9e" />
+<img width="1275" alt="Screenshot_20260520_152440" src="https://github.com/user-attachments/assets/540e539f-20f9-41ab-9b78-6ac8ebce4e9e" />
 </p>
 
 Next, we want to add the nplab folder to our workspace so we can easily access it from the sidebar. To do this, go to "File" > "Add Folder to Workspace...", navigate to the nplab folder and choose it. Then we can save our workspace to a file by going to "File" > "Save Workspace to File..." and saving it in our project folder.
@@ -225,25 +225,25 @@ Next, we want to add the nplab folder to our workspace so we can easily access i
 Your window should now look something like so
 
 <p align="center">
-<img width="1275" height="937" alt="Screenshot_20260520_152710" src="https://github.com/user-attachments/assets/11de1a31-2f7b-4e83-8459-b8172f72997b" />
+<img width="1275" alt="Screenshot_20260520_152710" src="https://github.com/user-attachments/assets/11de1a31-2f7b-4e83-8459-b8172f72997b" />
 </p>
 
 Finally, we just need to tell this new workspace to use our virtual environment we created in the NP-Lab folder. The easiest way to do this is to create a new python script, and select the python widget in the bottom-right like we did before.
 
 <p align="center">
-<img width="1275" height="937" alt="Screenshot_20260520_152908" src="https://github.com/user-attachments/assets/0b06022d-ed62-40f0-8fd7-4c25fb8840a7" />
+<img width="1275" alt="Screenshot_20260520_152908" src="https://github.com/user-attachments/assets/0b06022d-ed62-40f0-8fd7-4c25fb8840a7" />
 </p>
 
 This time, because there's multiple python projects in the workspace, you need to make sure to select them both by ticking them:
 
 <p align="center">
-<img width="612" height="98" alt="Screenshot_20260520_153002" src="https://github.com/user-attachments/assets/845e2a9d-418c-437f-8311-c82b0ac46816" />
+<img width="612" alt="Screenshot_20260520_153002" src="https://github.com/user-attachments/assets/845e2a9d-418c-437f-8311-c82b0ac46816" />
 </p>
 
 then select the already-existing `.venv` environment that it should automatically detect from the NP-Lab folder:
 
 <p align="center">
-<img width="612" height="195" alt="Screenshot_20260520_153104" src="https://github.com/user-attachments/assets/4be1069c-e0e8-435c-b7bc-7dc152631999" />
+<img width="612" alt="Screenshot_20260520_153104" src="https://github.com/user-attachments/assets/4be1069c-e0e8-435c-b7bc-7dc152631999" />
 </p>
 
 and that's it! You're good to go.
