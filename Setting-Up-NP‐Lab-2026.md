@@ -247,3 +247,12 @@ then select the already-existing `.venv` environment that it should automaticall
 </p>
 
 and that's it! You're good to go.
+
+Give it a spin with some code that uses NP-Lab, and hit the "Play" button in the top-right to run it. This will open a terminal at the bottom of the window in which the python code will run. For example, some code to open an HDF5 file in the NP-Lab H5 browser:
+
+<p align="center">
+<img width="1275" alt="Screenshot_20260520_153514-1" src="https://github.com/user-attachments/assets/84a22ea4-15ee-4ec6-a6eb-3ad8c50d1eac" />
+<img width="1186" alt="Screenshot_20260520_153721" src="https://github.com/user-attachments/assets/bb25c337-ce31-4acc-a8fa-72733c8a736f" />
+</p>
+
+
