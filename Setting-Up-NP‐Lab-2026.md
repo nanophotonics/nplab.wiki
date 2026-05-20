@@ -228,6 +228,8 @@ Your window should now look something like so
 <img width="1275" alt="Screenshot_20260520_152710" src="https://github.com/user-attachments/assets/11de1a31-2f7b-4e83-8459-b8172f72997b" />
 </p>
 
+where we have our current "project" within the folder we created, in my example above the "waw31" folder, and the NP-Lab folder included under "nplab". Therefore, we will create our project code in the former with the latter being present mostly for reference if we need to try and find where something is within NP-Lab.
+
 Finally, we just need to tell this new workspace to use our virtual environment we created in the NP-Lab folder. The easiest way to do this is to create a new python script, and select the python widget in the bottom-right like we did before.
 
 <p align="center">
