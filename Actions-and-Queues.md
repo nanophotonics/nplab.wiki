@@ -1,3 +1,5 @@
+!! WORK IN PROGRESS !!
+
 # Actions and Queues
 
 Being able to create self-contained measurement routines or "actions" that can then be used to build up a larger queue of actions is something most labs can benefit from. This functionality is provided by NPLab as part of its (new) `Action` infrastructure.
