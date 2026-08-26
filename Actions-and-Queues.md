@@ -361,7 +361,7 @@ To note are a handful a methods built into the `H5Action` class we extended from
 - `self.sleep(...)` causes the action to pause for the specified number of
   milliseconds. Important to use this and **not** `time.sleep` as this one can
   be interrupted in the event of the user pressing stop on the GUI.
-- `self.checkPoint()` if you have no `self.sleep(...)` calls in your code, make
+- `self.checkpoint()` if you have no `self.sleep(...)` calls in your code, make
   sure to put a checkpoint at points in your code where it is safe for your code
   to end early. These calls basically check to see if the stop button has been
   pressed.
