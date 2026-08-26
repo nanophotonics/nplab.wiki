@@ -366,7 +366,7 @@ To note are a handful a methods built into the `H5Action` class we extended from
   to end early. These calls basically check to see if the stop button has been
   pressed.
 
-  ## Example: IV Curve
+## Example: IV Curve
 
 ```python
 import pyjisa.autoload
