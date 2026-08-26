@@ -365,3 +365,87 @@ To note are a handful a methods built into the `H5Action` class we extended from
   sure to put a checkpoint at points in your code where it is safe for your code
   to end early. These calls basically check to see if the stop button has been
   pressed.
+
+  ## Example: IV Curve
+
+```python
+import pyjisa.autoload
+import numpy as np
+import h5py
+
+from nplab.measurement.action import *
+
+from jisa.devices.meter  import IMeter, TMeter
+from jisa.devices.source import VSource
+
+
+class IVCurve(H5Action):
+
+    # User-configurable parameters
+    voltages = Parameter(name = "Voltages [V]", defaultValue = [0.0, 1.0, 2.0, 3.0], type = Type.AUTO)
+    delay    = Parameter(name = "Delay Time",   defaultValue = 50,                   type = Type.TIME)
+    autoOff  = Parameter(name = "Auto Off?",    defaultValue = True,                 type = Type.AUTO)
+
+    # Required instruments
+    vsource  = Instrument(name = "Voltage Source", type = VSource, required = True)
+    imeter   = Instrument(name = "Ammeter",        type = IMeter,  required = True)
+
+    # User can optionally specify a thermometer to use to record temperature data
+    tmeter   = Instrument(name = "Thermometer",    type = TMeter,  required = False)
+
+    # Constructor
+    def __init__(self, description): 
+
+        super().__init__("IV Curve", description)
+        self.sweepData = None
+
+
+    # Main method
+    def main(self, data: h5py.Group):
+
+        # Source the first voltage and switch on instruments
+        self.vsource.setVoltage(self.voltages[0])
+        self.vsource.turnOn()
+        self.imeter.turnOn()
+
+        # If we have a thermometer, switch it on as well
+        if self.tmeter is not None:
+            self.tmeter.turnOn()
+
+        # Prepare an empty array to fill with data
+        self.sweepData = np.zeros((len(self.voltages), 3))
+
+        # Loop over each voltage specified by the user
+        for (i, voltage) in enumerate(self.voltages):
+
+            self.infoMessage("Sourcing %.02g V" % voltage)
+
+            self.vsource.setVoltage(voltage)
+
+            self.sleep(self.delay)
+
+            # After setting the voltage and waiting the delay time, record measurements
+            self.sweepData[i, 0] = voltage
+            self.sweepData[i, 1] = self.imeter.getCurrent()
+
+            # If there's no thermometer, just record NaN for the temeprature
+            self.sweepData[i, 2] = self.tmeter.getTemperature() if self.tmeter is not None else np.nan
+
+
+    # Finisher method / cleanup
+    def finish(self, data: h5py.Group):
+
+        # If data was recorded, now write it to the datafile
+        if self.sweepData is not None:
+            data.create_dataset("Sweep", data=self.sweepData)
+
+
+        # If user wants us to turn off instruments automatically, then do so
+        if self.autoOff:
+
+            self.vsource.turnOff()
+            self.imeter.turnOff()
+
+            if self.tmeter is not None:
+                self.tmeter.turnOff()
+  ```
