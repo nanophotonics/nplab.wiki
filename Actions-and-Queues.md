@@ -448,4 +448,30 @@ class IVCurve(H5Action):
 
             if self.tmeter is not None:
                 self.tmeter.turnOff()
-  ```
+```
+
+## Optional Methods
+
+In addition to the `main()` and `finish()` methods we have seen here, you can
+also further implement any of the `interrupted()` and `error()` methods should you wish
+to. Their definitions are included below:
+
+```python
+def error(self, errors: List[Exception], data: R = None):
+    '''This method is only called if the main() method finished in error (called before calling finish())'''
+    ...
+
+
+def interrupted(self, data: R = None):
+    '''This method is only called in the main() method is interrupted before completion (called before finish())'''
+    ...
+```
+
+These allow you to specify custom behaviour in the case of the action finishing
+in error or being interrupted by the user pressing the stop button. They both
+get handed the same `data` object as `main()` and `finish()`, but `error()`
+additionally receives a list of all exceptions (`errors`) that were thrown.
+
+This can be handy if there's some special protocol to follow if a given
+procedure fails. Both of these will be called **before** the `finish()` method
+in their respective use cases.
